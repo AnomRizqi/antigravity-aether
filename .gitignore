@@ -1,21 +1,8 @@
-# Dependencies & OS metadata
 node_modules/
 .DS_Store
 Thumbs.db
 Desktop.ini
-
-# Editor & AI agent directories
-.gemini/
-.antigravity/
-.claude/
-.cursor/
-.vscode/
-.idea/
-
-# Runtime & temporary artifacts
 *.log
 *.tmp
 *.bak
 *.receipt.json
-media/.stage.html
-tools/capture-previews.mjs

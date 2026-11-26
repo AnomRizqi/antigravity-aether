@@ -29,7 +29,7 @@ assert(licenseTxt.includes('Apache License') && licenseTxt.includes('Version 2.0
 assert(licenseTxt.includes('Copyright 2026 nomskii'), 'LICENSE must credit nomskii');
 assert(noticeTxt.includes('nomskii') && noticeTxt.includes('Apache License, Version 2.0'), 'NOTICE must credit nomskii under Apache-2.0');
 
-for (const legacyName of ['manage-wallpapers.cjs', 'ascii-wallpapers.js', 'wallpaper-scenes.js', 'wallpapers-main.js', 'install.ps1', 'install.sh', 'assets', 'tests']) {
+for (const legacyName of ['src', 'manage-wallpapers.cjs', 'ascii-wallpapers.js', 'wallpaper-scenes.js', 'wallpapers-main.js', 'install.ps1', 'install.sh', 'assets', 'tests']) {
   assert(!fs.existsSync(path.join(rootDir, legacyName)), `Legacy path ${legacyName} must not exist`);
 }
 

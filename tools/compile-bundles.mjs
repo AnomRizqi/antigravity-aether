@@ -16,7 +16,6 @@ const buildDir = path.join(rootDir, 'build');
 function stripModuleSyntax(relPath) {
   const full = path.join(coreDir, relPath);
   return fs.readFileSync(full, 'utf8')
-    .replace(/MIT License\./g, 'Licensed under Apache-2.0.')
     .replace(/^\s*import\s+[\s\S]*?from\s+['"][^'"]+['"];?\s*$/gm, '')
     .replace(/^\s*export\s+(const|let|var|function|class)\s+/gm, '$1 ')
     .replace(/^\s*export\s*\{[^}]*\};?\s*$/gm, '')
