@@ -1,0 +1,37 @@
+{
+  "name": "@nomskii/antigravity-aether",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Aether Workbench — 3D holographic & mathematical glyph rasterizer, Sobel media-to-ASCII studio, glassmorphism mixer, and quota telemetry HUD for Antigravity.",
+  "author": "nomskii <https://github.com/AnomRizqi>",
+  "license": "Apache-2.0",
+  "homepage": "https://anomrizqi.github.io/antigravity-aether/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AnomRizqi/antigravity-aether.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "aether-cli": "./bin/aether-cli.cjs"
+  },
+  "scripts": {
+    "compile": "node tools/compile-bundles.mjs",
+    "test": "node spec/aether-workbench.spec.cjs",
+    "inspect": "node bin/aether-cli.cjs inspect",
+    "check": "node bin/aether-cli.cjs check",
+    "deploy": "node bin/aether-cli.cjs deploy",
+    "revert": "node bin/aether-cli.cjs revert",
+    "catalog": "node bin/aether-cli.cjs catalog"
+  },
+  "keywords": [
+    "antigravity",
+    "aether-workbench",
+    "procedural-graphics",
+    "4d-polytope",
+    "cymatics",
+    "glassmorphism",
+    "nomskii"
+  ]
+}
