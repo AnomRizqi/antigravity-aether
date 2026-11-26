@@ -5,7 +5,7 @@
 **Procedural 3D/4D Glyph Rasterizer, Glassmorphism Compositor & Telemetry Suite for Antigravity**  
 Authored by **[nomskii](https://github.com/AnomRizqi)** · `SPDX-License-Identifier: Apache-2.0` · Zero External Dependencies · Node.js ≥ 18
 
-[Interactive Web Simulator](https://anomrizqi.github.io/antigravity-aether/) · [Issue Tracker](https://github.com/AnomRizqi/antigravity-aether/issues) · [Apache-2.0 License](LICENSE)
+[Interactive Web Simulator](https://anomrizqi.github.io/antigravity-aether/) · [Watch 60s Showcase Reel](media/showcase-reel.mp4) · [Issue Tracker](https://github.com/AnomRizqi/antigravity-aether/issues) · [Apache-2.0 License](LICENSE)
 
 </div>
 
@@ -118,7 +118,7 @@ antigravity-aether/
 │   └── bootstrap.sh                 # macOS / Linux POSIX bootstrapper
 ├── tools/
 │   └── compile-bundles.mjs          # Zero-dependency module bundler -> build/
-├── media/                           # 2560x1440 Retina PNG specimens
+├── media/                           # 60s H.264 showcase reel & 2560x1440 Retina PNG specimens
 ├── spec/
 │   └── aether-workbench.spec.cjs    # End-to-end automated specification suite
 ├── LICENSE                          # Apache License, Version 2.0

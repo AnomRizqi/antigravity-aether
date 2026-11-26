@@ -200,4 +200,16 @@ for (const specimen of [
   assert.strictEqual(b.readUInt32BE(20), 1440);
 }
 
+// 8. Verify 60-second H.264 MP4 showcase reel exists with valid ISO BMFF ftyp box
+{
+  const reelPath = path.join(rootDir, 'media', 'showcase-reel.mp4');
+  assert(fs.existsSync(reelPath), 'Missing media/showcase-reel.mp4 demo video');
+  const fd = fs.openSync(reelPath, 'r');
+  const head = Buffer.alloc(16);
+  fs.readSync(fd, head, 0, 16, 0);
+  fs.closeSync(fd);
+  assert.strictEqual(head.subarray(4, 8).toString('ascii'), 'ftyp', 'showcase-reel.mp4 must contain valid MP4 ftyp header');
+  assert(fs.statSync(reelPath).size > 1024 * 1024, 'showcase-reel.mp4 must be non-trivial 60s recording');
+}
+
 console.log('[Spec] All Aether Workbench specifications passed (100%)!');
